@@ -14,4 +14,4 @@ Docker va également permettre aux administrateurs IT d'accélérer le déploiem
 
 Un développeur travaille souvent sur son PC avec une configuration en propre. Mais au fil des tests, recette, déploiement et mise en production sur d’autres serveurs dans le cloud, privé et public, les configurations peuvent êtres différentes. Les réactions de l’application seront alors différentes et vous pouvez avoir des régressions fonctionnelles. Avec les conteneurs, chaque partie de l’application est dans un conteneur. Du fait que cela soit standard, l’environnement sera identique sur n’importe quelle plateforme, ce qui fait gagner un temps précieux dans les projets de développements. »
 
-https://github.com/Mostafa-Fadel/docker-container/blob/master/Image-Conteneur.png
+![](https://github.com/Mostafa-Fadel/docker-container/blob/master/Image-Conteneur.png)
